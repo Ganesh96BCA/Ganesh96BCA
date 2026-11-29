@@ -66,4 +66,22 @@ Currently seeking a final-year technical internship starting **February 2027** a
 Professional experience in data and database operations, complemented by academic software development projects and ongoing AI and Computer Vision learning.
 
 
+---
+
+## Professional Experience
+
+### Documentation Analyst – Data & Database Operations
+
+**Randstad India | Client: Caterpillar**  
+*June 2024 – September 2025 | India*
+
+- Developed SQL and PL/SQL queries, functions and stored procedures for database operations and process automation.
+- Used Python for data extraction, processing and structured dataset preparation.
+- Supported data warehousing, data validation and quality assurance.
+- Contributed to reporting and business intelligence workflows using Power BI and Advanced Excel.
+
+**Key Technologies:** Python | SQL | PL/SQL | Data Warehousing | Power BI | Advanced Excel
+
+
+
 
