@@ -36,3 +36,34 @@ My technical interests include:
 I am passionate about developing reliable software applications, data-driven solutions and intelligent systems.
 
 Currently seeking a final-year technical internship starting **February 2027** across France and other Schengen countries.
+
+
+---
+
+## Technical Skills
+
+### Core Technologies
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
+![PL/SQL](https://img.shields.io/badge/PL%2FSQL-C74634?style=for-the-badge)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+### Technical Expertise
+
+| Domain | Skills & Technologies |
+| :--- | :--- |
+| **Data Engineering** | Data Extraction, Processing, Warehousing, Validation & Automation |
+| **Databases** | Oracle, MySQL, SQL Server, Supabase |
+| **Software Development** | ASP.NET Core, FastAPI, REST APIs |
+| **Web Development** | JavaScript, React |
+| **AI & Computer Vision** | OpenCV, PyTorch, YOLO, NumPy, CVAT |
+| **Business Intelligence** | Power BI, Advanced Excel |
+
+Professional experience in data and database operations, complemented by academic software development projects and ongoing AI and Computer Vision learning.
+
+
+
