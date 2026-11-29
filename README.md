@@ -63,7 +63,7 @@ Currently seeking a final-year technical internship starting **February 2027** a
 | **AI & Computer Vision** | OpenCV, PyTorch, YOLO, NumPy, CVAT |
 | **Business Intelligence** | Power BI, Advanced Excel |
 
-Professional experience in data and database operations, complemented by academic software development projects and ongoing AI and Computer Vision learning.
+Professional experience in Data Engineering and Database Development, supported by hands-on academic projects in Software Engineering, Cloud Computing, AI and Computer Vision.
 
 
 ---
@@ -81,6 +81,38 @@ Professional experience in data and database operations, complemented by academi
 - Contributed to reporting and business intelligence workflows using Power BI and Advanced Excel.
 
 **Key Technologies:** Python | SQL | PL/SQL | Data Warehousing | Power BI | Advanced Excel
+
+
+---
+
+## Featured Projects
+
+### [Cloud-Based Video Fingerprint & Integrity Verification System](https://github.com/Ganesh96BCA/CloudVideoFingerprint)
+
+A cloud-based application designed for video fingerprinting, media integrity verification and duplicate content identification.
+
+- Frame-level video fingerprint generation.
+- Cloud-based media storage and verification.
+- Customer-based media management workflows.
+- API-driven application architecture.
+
+**Tech Stack:** Python, FastAPI, Supabase, OpenCV, SHA-256
+
+[View Repository](https://github.com/Ganesh96BCA/CloudVideoFingerprint)
+
+### [Goods Delivery Management System](https://github.com/Ganesh96BCA/Goods_delivery_App)
+
+A database-driven desktop application designed to manage goods ordering, delivery scheduling and role-based operations.
+
+- User authentication and profile management.
+- Role-based workflows for customers, schedulers and drivers.
+- Product ordering and delivery mission tracking.
+- Database integration using JDBC.
+
+**Tech Stack:** Java, Java Swing, MySQL, JDBC
+
+[View Repository](https://github.com/Ganesh96BCA/Goods_delivery_App)
+
 
 
 
