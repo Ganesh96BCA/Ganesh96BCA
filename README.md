@@ -22,21 +22,13 @@ ESIGELEC | Rouen, France
 
 ## About Me
 
-I am an MSc student in Software Engineering and Digital Transformation at ESIGELEC, France, with professional experience in data processing, database development, SQL and PL/SQL automation.
+MSc student in Software Engineering and Digital Transformation at ESIGELEC, France, with professional experience in Python-based data processing, database development, SQL and PL/SQL automation.
 
-My technical interests include:
+My interests span Data Engineering, Software Development, Cloud Computing, Artificial Intelligence and Computer Vision.
 
-- Data Engineering and Database Development
-- Software Engineering and Software Development
-- Backend and Full Stack Development
-- Artificial Intelligence and Machine Learning
-- Computer Vision and Image Processing
-- Cloud Computing and Data Systems
-
-I am passionate about developing reliable software applications, data-driven solutions and intelligent systems.
+I am focused on building reliable software applications, scalable data solutions and intelligent systems.
 
 Currently seeking a final-year technical internship starting **February 2027** across France and other Schengen countries.
-
 
 ---
 
@@ -52,7 +44,7 @@ Currently seeking a final-year technical internship starting **February 2027** a
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-### Technical Expertise
+### Technical Domains
 
 | Domain | Skills & Technologies |
 | :--- | :--- |
@@ -98,7 +90,6 @@ A cloud-based application designed for video fingerprinting, media integrity ver
 
 **Tech Stack:** Python, FastAPI, Supabase, OpenCV, SHA-256
 
-[View Repository](https://github.com/Ganesh96BCA/CloudVideoFingerprint)
 
 ### [Goods Delivery Management System](https://github.com/Ganesh96BCA/Goods_delivery_App)
 
@@ -110,9 +101,6 @@ A database-driven desktop application designed to manage goods ordering, deliver
 - Database integration using JDBC.
 
 **Tech Stack:** Java, Java Swing, MySQL, JDBC
-
-[View Repository](https://github.com/Ganesh96BCA/Goods_delivery_App)
-
 
 ---
 
