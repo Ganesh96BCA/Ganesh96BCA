@@ -40,7 +40,7 @@ Currently seeking a final-year technical internship starting **February 2027** a
 
 ---
 
-## Technical Skills
+## Technical Skills & Competencies
 
 ### Core Technologies
 
@@ -112,6 +112,26 @@ A database-driven desktop application designed to manage goods ordering, deliver
 **Tech Stack:** Java, Java Swing, MySQL, JDBC
 
 [View Repository](https://github.com/Ganesh96BCA/Goods_delivery_App)
+
+
+---
+
+## Open to Opportunities
+
+Currently seeking a final-year MSc internship in:
+
+- Data Engineering
+- Software Engineering & Development
+- Backend & Full Stack Development
+- Artificial Intelligence & Machine Learning
+- Computer Vision
+
+**Availability:** February 2027
+
+**Location:** France | Open to opportunities across Schengen countries
+
+**Contact:** [Connect with me on LinkedIn](https://www.linkedin.com/in/ganesh-jaisankar/)
+
 
 
 
