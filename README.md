@@ -107,7 +107,9 @@ A database-driven desktop application designed to manage goods ordering, deliver
 Academic R&D team project focused on robotics, artificial intelligence and computer vision for object detection and recognition. Individual contributions include dataset collection, automated video frame extraction, image preprocessing, quality assessment, duplicate detection, dataset validation and preparation for object annotation and model training.
 
 **Tech Stack:** Python, OpenCV, NumPy, Pillow, ImageHash, FFmpeg, Git, GitHub, GitHub Codespaces
+
 **Project Technologies:** CVAT, YOLO, Computer Vision, Object Detection
+
 **Status:** In Development | Academic R&D Project
 
 ---
