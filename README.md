@@ -102,6 +102,14 @@ A database-driven desktop application designed to manage goods ordering, deliver
 
 **Tech Stack:** Java, Java Swing, MySQL, JDBC
 
+### Robotics R&D – Perception & Recognition (Ongoing)
+
+Academic team project focused on robotics and computer vision, with individual contributions to image dataset collection, video frame extraction, data preprocessing and image quality validation for object detection.
+
+**Tech Stack:** Python, OpenCV, Computer Vision, Git
+
+**Status:** In Development | Academic R&D Project
+
 ---
 
 ## Open to Opportunities
